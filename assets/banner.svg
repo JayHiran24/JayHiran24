@@ -1,72 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Jay Abhay Hiran — Data Scientist and Data Analyst">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1324"/>
-      <stop offset="55%" stop-color="#132542"/>
-      <stop offset="100%" stop-color="#1E3A5F"/>
-    </linearGradient>
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D4470C"/>
-      <stop offset="55%" stop-color="#FB923C"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
-    </linearGradient>
-    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Jay Abhay Hiran — Data Scientist and Data Analyst">
+  <!-- Clean White Background with Hairline Border -->
+  <rect width="1200" height="200" rx="12" fill="#FFFFFF"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="198.5" rx="11.25" fill="none" stroke="#E4E4E7" stroke-width="1.5"/>
 
-  <!-- Base Card -->
-  <rect width="1200" height="320" rx="18" fill="url(#bgGrad)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#gridPattern)"/>
-  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <!-- Subtle Left Blue Accent Rule -->
+  <rect x="44" y="38" width="4" height="124" rx="2" fill="#1D4ED8"/>
 
-  <!-- Decorative Accent Glow Circles -->
-  <circle cx="1090" cy="70" r="140" fill="#38BDF8" fill-opacity="0.07"/>
-  <circle cx="1020" cy="260" r="110" fill="#FB923C" fill-opacity="0.08"/>
-
-  <!-- Top Accent Bar -->
-  <rect x="48" y="38" width="64" height="4" rx="2" fill="url(#accentLine)"/>
-  <text x="124" y="44" fill="#FB923C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
-    PUNE, INDIA · OPEN TO RELOCATE (PAN INDIA)
+  <!-- Location & Availability -->
+  <text x="68" y="54" fill="#1D4ED8" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+    Pune, India · Open to Relocate (PAN India)
   </text>
 
-  <!-- Main Heading -->
-  <text x="48" y="114" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">
+  <!-- Name -->
+  <text x="68" y="100" fill="#18181B" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">
     Jay Abhay Hiran
   </text>
 
-  <!-- Role Subtitle -->
-  <text x="48" y="156" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600">
+  <!-- Roles & Education -->
+  <text x="68" y="132" fill="#3F3F46" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600">
     Data Scientist &amp; Data Analyst  ·  M.Tech Data Science &amp; Engineering (BITS Pilani)
   </text>
 
-  <!-- Tagline -->
-  <text x="48" y="192" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">
-    Bridging Automobile Engineering, Power BI Commercial Analytics, Python ETL Automation &amp; Streaming ML
+  <!-- Short Readable Description -->
+  <text x="68" y="160" fill="#52525B" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
+    Building applied ML models, streaming data pipelines, Power BI dashboards, and Python automation workflows.
   </text>
-
-  <!-- Bottom 4 Metric Pills -->
-  <g transform="translate(48, 224)">
-    <rect width="260" height="62" rx="10" fill="#0F1C34" stroke="#28426B" stroke-width="1"/>
-    <text x="16" y="28" fill="#FB923C" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="800">93% Effort Cut</text>
-    <text x="16" y="48" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">ASN/EDI Python pipeline (4–5h → &lt;20m)</text>
-  </g>
-
-  <g transform="translate(324, 224)">
-    <rect width="260" height="62" rx="10" fill="#0F1C34" stroke="#28426B" stroke-width="1"/>
-    <text x="16" y="28" fill="#38BDF8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="800">10 Power BI Suites</text>
-    <text x="16" y="48" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">Across 13 OEM &amp; Tier-1 accounts</text>
-  </g>
-
-  <g transform="translate(600, 224)">
-    <rect width="260" height="62" rx="10" fill="#0F1C34" stroke="#28426B" stroke-width="1"/>
-    <text x="16" y="28" fill="#34D399" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="800">2.70 Cycles MAE</text>
-    <text x="16" y="48" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">EV Battery RUL LOCO-CV (R² 0.955)</text>
-  </g>
-
-  <g transform="translate(876, 224)">
-    <rect width="276" height="62" rx="10" fill="#0F1C34" stroke="#28426B" stroke-width="1"/>
-    <text x="16" y="28" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="800">0.3–0.7s Latency</text>
-    <text x="16" y="48" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">Kafka → Spark Streaming → TimescaleDB</text>
-  </g>
 </svg>
