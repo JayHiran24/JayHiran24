@@ -22,7 +22,7 @@
 
 **Data Scientist & Data Analyst** combining an **M.Tech in Data Science & Engineering (BITS Pilani, 2024–2026)** and a **B.Tech in Automobile Engineering (CGPA 8.55/10, Distinction)** with **3.5+ years** of hands-on experience in commercial analytics, Power BI reporting, and Python workflow automation.
 
-- **Technical & Automation Engineer — AA Infinite Global Alliance** (`Jan 2026 – Present`, *Pune, India*): Engineered a six-step Python ASN/EDI workflow reducing weekly manual effort from `4–5 hours` to `<20 minutes` (**~93% reduction**) while retaining manual verification; automated Excel KPI refreshers and developing OCR invoice extraction & warehouse dead-stock analysis.
+- **Technical Analyst — AA Infinite Global Alliance** (`Jan 2026 – Present`, *Pune, India*): Engineered a six-step Python ASN/EDI workflow reducing weekly manual effort from `4–5 hours` to `<20 minutes` (**~93% reduction**) while retaining manual verification; automated Excel KPI refreshers and developing OCR invoice extraction & warehouse dead-stock analysis.
 - **Sales Analyst — Linamar Corporation** (`Mar 2023 – Oct 2025`, *Pune, India*): Built and maintained **10 interconnected Power BI dashboards**, analyzed monthly SIAM/ACMA datasets and S&P Global production forecasts across **13 OEM and Tier-1 accounts**, and managed LME aluminium pricing models in Excel.
 - **Engineering Intern — Tata Motors** (`Jun 2022 – Nov 2022`, *PV Engine Plant · Pune, India · Production Engineering*): Applied HIRA root-cause analysis and 5S/Poka-yoke methods to diesel engine assembly quality and standardized QA checklists.
 - **Target Roles:** `Data Scientist` · `Associate Data Scientist` · `Data Analyst` · `Analytics Engineer` *(Pune / PAN India)*
