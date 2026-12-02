@@ -34,16 +34,19 @@
 | Project | Stack | Verified Outcomes | Links |
 |---|---|---|---|
 | **EV Battery Degradation Prediction & Monitoring** | `Python` `XGBoost` `PySpark` `Kafka` `TimescaleDB` `FastAPI` `Streamlit` `SHAP` | **2.70-cycle MAE** (`R² 0.955`) NASA 4°C LOCO-CV; **2.32-cycle** held-out MAE vs `5.26` linear baseline; **0.3–0.7s** batch latency; **52,573** EV-464 fleet records validated (`2.5%` SoH MAE) | [Repository](https://github.com/JayHiran24/EV-Battery-Project) |
+| **Consumer Loan Propensity Prediction** | `Python` `Scikit-learn` `Pandas` `StratifiedKFold` `GridSearchCV` | Leakage-free `Pipeline` on **5,000 banking records** (`9.6%` positive class); tuned Random Forest reached **99.5% accuracy**, **0.974 F1**, **0.999 ROC-AUC**, **0.993 PR-AUC** (`93/96` buyers, `2` FP) | [Repository](https://github.com/JayHiran24/loan-propensity-prediction) |
+| **Steam Games Classification (PySpark MLlib)** | `PySpark` `Spark SQL` `MLlib` `GBTClassifier` `Random Forest` | Batch distributed pipeline across **89,618 Steam titles**; fixed zero-collapsing `peak_ccu` IQR bug via `log1p`; GBT achieved **0.762 weighted F1**, **0.835 ROC-AUC**, **37.0% minority recall** (`1.83×` RF) | [Repository](https://github.com/JayHiran24/steam-games-classification-pyspark) |
+| **Retail Inventory Star Schema & Python ETL** | `PostgreSQL DDL` `SQLite 3` `Python` `Pandas` `Star Schema` | 5-table dimensional schema with **13 B-tree indexes** & `CHECK`/FK constraints; 6-stage Python ETL cleansed **821 → 811 rows** (`0` FK violations across 5 analytical SQL queries) | [Repository](https://github.com/JayHiran24/retail-inventory-star-schema-etl) |
 | **Indian Used-Car Market Analysis** | `Python` `Pandas` `Streamlit` `Seaborn` `Matplotlib` | Interactive EDA dashboard across **301 CarDekho listings**, engineered `Car_Age` & `Brand` features, KDE price distributions & top-10 brand resale rankings | [Repository](https://github.com/JayHiran24/used-car-analysis) · [Live App](https://jayhiran24-used-car-analysis-io.streamlit.app) |
-| **Personal Portfolio & Resume** | `HTML` `CSS` `Vanilla JS` `GitHub Pages` | Clean white-first editorial portfolio uniting Data Science & Data Analytics work, project filters, and verified metrics | [Live Site](https://jayhiran24.github.io/) · [Repository](https://github.com/JayHiran24/jayhiran24.github.io) |
+| **Personal Portfolio & Resume** | `HTML` `CSS` `Vanilla JS` `GitHub Pages` | Interactive portfolio uniting Data Science & Data Analytics work, project filters, and verified metrics | [Live Site](https://jayhiran24.github.io/) · [Repository](https://github.com/JayHiran24/jayhiran24.github.io) |
 
 ---
 
 ### Core Technical Toolkit
 
-- **Programming & Databases:** Python (`Pandas`, `NumPy`, `SciPy`, `PyArrow`), SQL (`PostgreSQL`, `TimescaleDB`, Window Functions, CTEs), Advanced Excel (`Power Query`, `VBA`)
-- **Machine Learning & Statistics:** XGBoost, Gradient Boosting, Random Forest, Scikit-learn, Isolation Forest, Feature Engineering, Leak-free Cross-Validation (`LOCO-CV`, `StratifiedKFold`), SHAP, Optuna, MLflow
-- **Data Pipelines, Streaming & APIs:** Apache Spark (`PySpark`, Structured Streaming), Apache Kafka, FastAPI, Pydantic, ETL Automation, Docker Compose, Git, Pytest
+- **Programming & Databases:** Python (`Pandas`, `NumPy`, `SciPy`, `PyArrow`), SQL (`PostgreSQL`, `TimescaleDB`, `SQLite`, Star Schema DDL, Window Functions, CTEs), Advanced Excel (`Power Query`, `VBA`)
+- **Machine Learning & Statistics:** XGBoost, Gradient Boosting (`GBTClassifier`), Random Forest, Scikit-learn, Isolation Forest, Feature Engineering, Leak-free Cross-Validation (`LOCO-CV`, `StratifiedKFold`), SHAP, Optuna, MLflow
+- **Data Pipelines, Streaming & APIs:** Apache Spark (`PySpark MLlib`, Structured Streaming), Apache Kafka, FastAPI, Pydantic, ETL Automation, Docker Compose, Git, Pytest
 - **BI, Visualization & Automation:** Power BI (`DAX`, Star Schema), Streamlit, Matplotlib, Seaborn, Plotly, Selenium, Tesseract OCR, OpenPyXL
 
 ---
